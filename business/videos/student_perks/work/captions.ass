@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,65,&H0000D7FF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,8,108,108,144,1
+Style: Tr,DejaVu Sans,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,1,0,0,100,100,0,0,1,4,1,8,108,108,332,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:05.34,Tr,,0,0,0,,आपका कॉलेज आईडी हज़ारों रुपये का है। ज़्यादातर छात्र इसे कभी इस्तेमाल नहीं करते।
+Dialogue: 0,0:00:00.50,0:00:02.73,Cap,,0,0,0,,{\kf33}Your {\kf49}college {\kf22}ID {\kf22}is {\kf38}worth {\kf60}thousands
+Dialogue: 0,0:00:02.73,0:00:04.69,Cap,,0,0,0,,{\kf22}of {\kf49}rupees. {\kf33}Most {\kf54}students {\kf38}never
+Dialogue: 0,0:00:04.69,0:00:05.34,Cap,,0,0,0,,{\kf38}claim {\kf27}it.
+Dialogue: 0,0:00:06.00,0:00:11.64,Tr,,0,0,0,,पहला: Google AI Plus, पूरे एक साल मुफ़्त। 31 दिसंबर से पहले लें।
+Dialogue: 0,0:00:06.00,0:00:07.62,Cap,,0,0,0,,{\kf39}One: {\kf52}Google {\kf26}AI {\kf45}Plus,
+Dialogue: 0,0:00:07.62,0:00:09.44,Cap,,0,0,0,,{\kf39}free {\kf32}for {\kf20}a {\kf45}whole {\kf45}year.
+Dialogue: 0,0:00:09.44,0:00:11.64,Cap,,0,0,0,,{\kf45}Claim {\kf26}it {\kf52}before {\kf26}31 {\kf71}December.
+Dialogue: 0,0:00:13.00,0:00:19.41,Tr,,0,0,0,,दूसरा: GitHub Student Pack। एक बार वेरिफ़ाई, लगभग पंद्रह मुफ़्त टूल, तेरह साल की उम्र से।
+Dialogue: 0,0:00:13.00,0:00:15.24,Cap,,0,0,0,,{\kf38}Two: {\kf32}the {\kf51}GitHub {\kf58}Student {\kf45}Pack.
+Dialogue: 0,0:00:15.24,0:00:17.48,Cap,,0,0,0,,{\kf32}One {\kf51}check, {\kf45}about {\kf58}fifteen {\kf39}free
+Dialogue: 0,0:00:17.48,0:00:19.41,Cap,,0,0,0,,{\kf51}tools, {\kf38}from {\kf32}age {\kf70}thirteen.
+Dialogue: 0,0:00:20.50,0:00:25.96,Tr,,0,0,0,,तीसरा: सस्ता संगीत। Spotify और Apple Music, उनहत्तर रुपये महीना।
+Dialogue: 0,0:00:20.50,0:00:22.20,Cap,,0,0,0,,{\kf50}Three: {\kf44}music {\kf31}for {\kf44}less.
+Dialogue: 0,0:00:22.20,0:00:24.02,Cap,,0,0,0,,{\kf57}Spotify {\kf31}and {\kf44}Apple {\kf50}Music,
+Dialogue: 0,0:00:24.02,0:00:25.96,Cap,,0,0,0,,{\kf75}sixty-nine {\kf50}rupees {\kf19}a {\kf50}month.
+Dialogue: 0,0:00:27.00,0:00:33.04,Tr,,0,0,0,,चौथा: सस्ती उड़ान। Air India में दस प्रतिशत तक छूट और दस किलो ज़्यादा सामान।
+Dialogue: 0,0:00:27.00,0:00:28.71,Cap,,0,0,0,,{\kf43}Four: {\kf30}fly {\kf37}home {\kf61}cheaper.
+Dialogue: 0,0:00:28.71,0:00:31.21,Cap,,0,0,0,,{\kf31}Air {\kf43}India {\kf43}gives {\kf24}up {\kf24}to {\kf30}ten {\kf55}percent
+Dialogue: 0,0:00:31.21,0:00:33.04,Cap,,0,0,0,,{\kf30}off {\kf30}and {\kf31}ten {\kf43}kilos {\kf49}extra.
+Dialogue: 0,0:00:34.00,0:00:38.69,Tr,,0,0,0,,पाँचवाँ: Azure देता है सौ डॉलर का क्लाउड क्रेडिट। कार्ड की ज़रूरत नहीं।
+Dialogue: 0,0:00:34.00,0:00:35.91,Cap,,0,0,0,,{\kf41}Five: {\kf41}Azure {\kf41}gives {\kf17}a {\kf52}hundred
+Dialogue: 0,0:00:35.91,0:00:37.59,Cap,,0,0,0,,{\kf52}dollars {\kf23}of {\kf41}cloud {\kf52}credit.
+Dialogue: 0,0:00:37.59,0:00:38.69,Cap,,0,0,0,,{\kf23}No {\kf35}card {\kf52}needed.
+Dialogue: 0,0:00:41.00,0:00:46.77,Tr,,0,0,0,,सिर्फ़ अपना असली स्टूडेंट आईडी इस्तेमाल करें। ऑफ़र बदलते हैं, पहले पेज ज़रूर देखें।
+Dialogue: 0,0:00:41.00,0:00:42.46,Cap,,0,0,0,,{\kf32}Use {\kf38}only {\kf38}your {\kf38}own,
+Dialogue: 0,0:00:42.46,0:00:44.81,Cap,,0,0,0,,{\kf38}real {\kf57}student {\kf32}ID. {\kf51}Offers {\kf57}change,
+Dialogue: 0,0:00:44.81,0:00:46.77,Cap,,0,0,0,,{\kf25}so {\kf44}check {\kf38}each {\kf38}page {\kf51}first.
+Dialogue: 0,0:00:47.02,0:00:49.73,Tr,,0,0,0,,इसे सेव करें, कॉलेज वाले दोस्त को भेजें।
+Dialogue: 0,0:00:47.02,0:00:48.55,Cap,,0,0,0,,{\kf34}Save {\kf39}this. {\kf34}Send {\kf23}it {\kf23}to
+Dialogue: 0,0:00:48.55,0:00:49.73,Cap,,0,0,0,,{\kf17}a {\kf51}college {\kf51}friend.
