@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,65,&H0000D7FF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,8,108,108,144,1
+Style: Tr,DejaVu Sans,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,1,0,0,100,100,0,0,1,4,1,8,108,108,332,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:03.34,Tr,,0,0,0,,आपकी बाँह मुड़ती कैसे है? चलिए अंदर देखें।
+Dialogue: 0,0:00:00.40,0:00:02.07,Cap,,0,0,0,,{\kf29}Why {\kf35}does {\kf35}your {\kf29}arm {\kf40}bend?
+Dialogue: 0,0:00:02.07,0:00:03.34,Cap,,0,0,0,,{\kf40}Let's {\kf35}look {\kf52}inside.
+Dialogue: 0,0:00:03.59,0:00:06.34,Tr,,0,0,0,,बाइसेप्स के दो सिरे हैं, पर मांसपेशी एक ही है।
+Dialogue: 0,0:00:03.59,0:00:05.33,Cap,,0,0,0,,{\kf28}The {\kf45}biceps {\kf28}has {\kf28}two {\kf45}heads,
+Dialogue: 0,0:00:05.33,0:00:06.34,Cap,,0,0,0,,{\kf28}but {\kf28}one {\kf45}belly.
+Dialogue: 0,0:00:07.80,0:00:10.89,Tr,,0,0,0,,एक टेंडन अग्रबाहु की हड्डी, रेडियस, को खींचता है।
+Dialogue: 0,0:00:07.80,0:00:09.71,Cap,,0,0,0,,{\kf28}One {\kf45}tendon {\kf39}pulls {\kf28}the {\kf51}forearm
+Dialogue: 0,0:00:09.71,0:00:10.89,Cap,,0,0,0,,{\kf39}bone, {\kf28}the {\kf51}radius.
+Dialogue: 0,0:00:12.60,0:00:15.12,Tr,,0,0,0,,इसके नीचे ब्रेकियलिस मोड़ने का मुख्य काम करता है।
+Dialogue: 0,0:00:12.60,0:00:13.98,Cap,,0,0,0,,{\kf33}Under {\kf24}it, {\kf24}the {\kf57}brachialis
+Dialogue: 0,0:00:13.98,0:00:15.12,Cap,,0,0,0,,{\kf19}is {\kf24}the {\kf29}main {\kf43}bender.
+Dialogue: 0,0:00:17.20,0:00:20.21,Tr,,0,0,0,,कोहनी एक कब्ज़ा जोड़ है। यह एक ही दिशा में मुड़ती है।
+Dialogue: 0,0:00:17.20,0:00:18.68,Cap,,0,0,0,,{\kf27}The {\kf38}elbow {\kf22}is {\kf16}a {\kf44}hinge.
+Dialogue: 0,0:00:18.68,0:00:20.21,Cap,,0,0,0,,{\kf22}It {\kf38}bends {\kf27}one {\kf27}way {\kf38}only.
+Dialogue: 0,0:00:21.40,0:00:24.15,Tr,,0,0,0,,रंग इसे हड्डी, मांसपेशी और चर्बी में बाँटते हैं।
+Dialogue: 0,0:00:21.40,0:00:23.13,Cap,,0,0,0,,{\kf49}Colours {\kf32}sort {\kf22}it {\kf32}into {\kf38}bone,
+Dialogue: 0,0:00:23.13,0:00:24.15,Cap,,0,0,0,,{\kf43}muscle {\kf27}and {\kf32}fat.
+Dialogue: 0,0:00:25.80,0:00:28.13,Tr,,0,0,0,,मांसपेशियाँ खींचती हैं। हड्डियाँ उत्तोलक हैं।
+Dialogue: 0,0:00:25.80,0:00:26.69,Cap,,0,0,0,,{\kf50}Muscles {\kf39}pull.
+Dialogue: 0,0:00:26.69,0:00:28.13,Cap,,0,0,0,,{\kf39}Bones {\kf28}are {\kf28}the {\kf50}levers.
