@@ -1,0 +1,140 @@
+<!doctype html><html><head><meta charset="utf-8"><title>AWS Assurance carousel</title>
+<style>
+@font-face{font-family:IDisp;src:url(/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf)}
+@font-face{font-family:IDispM;src:url(/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf)}
+@font-face{font-family:I;src:url(/usr/share/fonts/opentype/inter/Inter-Medium.otf)}
+@font-face{font-family:IS;src:url(/usr/share/fonts/opentype/inter/Inter-SemiBold.otf)}
+@page{size:1080px 1350px;margin:0}
+:root{--ink:#10202b;--paper:#f4f6f3;--teal:#0f6b6e;--teal2:#d7ebe9;--amber:#c8861d;--muted:#5a6872;--red:#b4483b;--line:#cfd8d6}
+*{box-sizing:border-box}body{margin:0;background:#888}
+.slide{width:1080px;height:1350px;background:var(--paper);color:var(--ink);position:relative;padding:96px 90px 120px;display:flex;flex-direction:column;gap:34px;page-break-after:always;overflow:hidden;font:400 34px/1.42 I,sans-serif}
+.kicker{font:600 24px/1 IS,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font:700 78px/1.04 IDisp,sans-serif;margin:0;letter-spacing:-.015em}
+h2{font:700 62px/1.08 IDisp,sans-serif;margin:0;letter-spacing:-.01em}
+p{margin:0}.muted{color:var(--muted)}
+.foot{position:absolute;left:90px;right:90px;bottom:54px;display:flex;justify-content:space-between;font:500 22px I,sans-serif;color:var(--muted);border-top:2px solid var(--line);padding-top:18px}
+.big{font:700 150px/1 IDisp,sans-serif;color:var(--teal)}
+.list{display:grid;gap:26px}.row{display:grid;grid-template-columns:64px 1fr;gap:22px;align-items:start}
+.dot{width:64px;height:64px;border-radius:50%;background:var(--teal2);color:var(--teal);font:700 30px/64px IDisp;text-align:center}
+.x{background:#f1dcd8;color:var(--red)}
+.card{background:#fff;border:2px solid var(--line);border-radius:18px;padding:30px 34px}
+.hi{color:var(--amber)} b{font-family:IS}
+.tag{display:inline-block;background:var(--ink);color:var(--paper);font:600 24px IS;padding:10px 18px;border-radius:8px}
+.cover{background:var(--ink);color:var(--paper)}.cover .kicker{color:#7fc8c4}.cover .foot{color:#9fb1bb;border-color:#2b3d49}.cover .muted{color:#a9bac3}
+.swipe{font:600 30px IS;color:#e5b05c}
+</style></head><body>
+
+<section class="slide cover">
+  <div class="kicker">New from AWS · 1 Dec 2026</div>
+  <h1>Compliance teams spend <span style="color:#e5b05c">~3 months a year</span> collecting screenshots for audits.</h1>
+  <p class="muted" style="font-size:38px">AWS just launched AWS Assurance to make audit readiness always-on. Here is how it works, in 7 slides.</p>
+  <p class="swipe">Swipe →</p>
+  <div class="foot"><span>Syed Shafai · Insurance BA &amp; UAT</span><span>1 / 8</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">The problem</div>
+  <h2>Audits are periodic. Cloud changes every minute.</h2>
+  <div class="list">
+    <div class="row"><div class="dot x">1</div><p>Evidence is gathered by hand: <b>screenshots, spreadsheets, config exports</b>, then repeated next audit cycle.</p></div>
+    <div class="row"><div class="dot x">2</div><p>You pass the audit, then a <b>new resource drifts out of compliance</b> weeks later and nobody notices.</p></div>
+    <div class="row"><div class="dot x">3</div><p>Most tools check only technical settings and <b>ignore policies, training records and procedures</b> that frameworks also need.</p></div>
+    <div class="row"><div class="dot x">4</div><p><b>AI agents</b> now change environments faster than any manual check can follow.</p></div>
+  </div>
+  <div class="foot"><span>Source: AWS Security Blog, 1 Dec 2026</span><span>2 / 8</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">How it works</div>
+  <h2>A loop, not a yearly project</h2>
+  <svg viewBox="0 0 900 820" width="900" height="820" style="margin-top:-6px">
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f6b6e"/></marker></defs>
+    <circle cx="450" cy="410" r="300" fill="none" stroke="#cfd8d6" stroke-width="3" stroke-dasharray="6 10"/>
+    <g id="nodes"></g>
+    <text x="450" y="390" text-anchor="middle" style="font:700 44px IDisp;fill:#10202b">Always-on</text>
+    <text x="450" y="440" text-anchor="middle" style="font:500 30px I;fill:#5a6872">audit readiness</text>
+  </svg>
+  <div class="foot"><span>Re-runs automatically whenever a resource changes</span><span>3 / 8</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">The clever part</div>
+  <h2>Collect evidence once. <span class="hi">Map it everywhere.</span></h2>
+  <svg viewBox="0 0 900 470" width="900" height="470">
+    <rect x="20" y="175" width="300" height="120" rx="16" fill="#0f6b6e"/>
+    <text x="170" y="225" text-anchor="middle" style="font:700 32px IDisp;fill:#fff">1 piece of evidence</text>
+    <text x="170" y="265" text-anchor="middle" style="font:500 26px I;fill:#d7ebe9">e.g. encryption policy</text>
+    <g style="font:700 32px IDisp;fill:#10202b">
+      <path d="M320 235 C430 235 450 75 560 75" stroke="#c8861d" stroke-width="5" fill="none"/>
+      <path d="M320 235 C430 235 450 235 560 235" stroke="#c8861d" stroke-width="5" fill="none"/>
+      <path d="M320 235 C430 235 450 395 560 395" stroke="#c8861d" stroke-width="5" fill="none"/>
+      <rect x="560" y="30" width="320" height="90" rx="14" fill="#fff" stroke="#cfd8d6" stroke-width="2"/><text x="720" y="88" text-anchor="middle">SOC 2</text>
+      <rect x="560" y="190" width="320" height="90" rx="14" fill="#fff" stroke="#cfd8d6" stroke-width="2"/><text x="720" y="248" text-anchor="middle">PCI DSS</text>
+      <rect x="560" y="350" width="320" height="90" rx="14" fill="#fff" stroke="#cfd8d6" stroke-width="2"/><text x="720" y="408" text-anchor="middle">NIST 800-53</text>
+    </g>
+  </svg>
+  <div style="display:flex;gap:28px"><div class="card" style="flex:1"><div class="big" style="font-size:96px">15+</div><p class="muted">built-in frameworks, plus your own custom ones</p></div><div class="card" style="flex:1"><div class="big" style="font-size:96px">4,000+</div><p class="muted">controls covered</p></div></div>
+  <div class="foot"><span>Bulk-upload policy documents; each is linked to every control it satisfies</span><span>4 / 8</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Not a flat list of findings</div>
+  <h2>Every gap is ranked, located and comes with a fix</h2>
+  <div class="card" style="border-left:10px solid var(--red)"><span class="tag" style="background:var(--red)">High priority</span><p style="margin-top:16px">Misconfigured IAM policy in a <b>production account holding health data</b></p></div>
+  <div class="card" style="border-left:10px solid var(--line)"><span class="tag" style="background:#8a979f">Low priority</span><p style="margin-top:16px">Tagging inconsistency in a <b>development sandbox</b></p></div>
+  <div class="list" style="gap:18px">
+    <div class="row"><div class="dot">✓</div><p>Step-by-step fix, with <b>CLI commands ready to apply</b></p></div>
+    <div class="row"><div class="dot">✓</div><p>Exact <b>resource, account and Region</b> for each finding</p></div>
+    <div class="row"><div class="dot">✓</div><p>Mark controls <b>"not applicable"</b> so you stop chasing irrelevant ones</p></div>
+  </div>
+  <div class="foot"><span>Source: AWS Security Blog, 1 Dec 2026</span><span>5 / 8</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Built for the AI era</div>
+  <h2>AI agents are audited like everything else</h2>
+  <div class="list">
+    <div class="row"><div class="dot">1</div><p>Scans <b>AI agents</b> alongside the rest of the infrastructure, starting with agents built on <b>Amazon Bedrock AgentCore</b>.</p></div>
+    <div class="row"><div class="dot">2</div><p>Assessments run <b>continuously</b>, so drift shows up in near real time, not at the next audit.</p></div>
+    <div class="row"><div class="dot">3</div><p>An <b>MCP server</b> lets AI assistants query compliance posture, findings and evidence inside your existing GRC and security workflows.</p></div>
+  </div>
+  <div class="card" style="background:var(--teal2);border-color:var(--teal2)"><p><b>Why it matters:</b> agents act fast and on their own. Compliance checks now have to move at the same speed.</p></div>
+  <div class="foot"><span>Source: AWS Security Blog, 1 Dec 2026</span><span>6 / 8</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Can you trust the AI?</div>
+  <h2>AWS's answer: models plus automated reasoning</h2>
+  <div class="list">
+    <div class="row"><div class="dot">1</div><p>Language models trained on <b>500,000+ compliance-specific samples</b>.</p></div>
+    <div class="row"><div class="dot">2</div><p><b>Automated reasoning</b> checks outputs; each control is split into small criteria and gives <b>the same result every time</b>, with plain-English explanations.</p></div>
+    <div class="row"><div class="dot">3</div><p>Evidence comes straight from <b>CloudTrail, Config, IAM and Organizations</b>.</p></div>
+    <div class="row"><div class="dot">4</div><p>Stored in an <b>AWS-managed immutable store or your own S3 bucket</b> (you control encryption, residency, retention).</p></div>
+  </div>
+  <div class="foot"><span>Claims as stated by AWS; not independently tested</span><span>7 / 8</span></div>
+</section>
+
+<section class="slide cover">
+  <div class="kicker">My take, as an insurance BA</div>
+  <h2 style="color:var(--paper)">Tools collect the evidence. People still decide what "compliant" means.</h2>
+  <div class="list" style="color:#dfe7ea">
+    <div class="row"><div class="dot" style="background:#21404a;color:#7fc8c4">→</div><p>Someone must choose which controls apply, own the policy documents and sign off the gaps. That is BA, UAT and GRC work.</p></div>
+    <div class="row"><div class="dot" style="background:#21404a;color:#7fc8c4">→</div><p>Regulated sectors like insurance and banking feel audit pain the most, so they are likely early users.</p></div>
+    <div class="row"><div class="dot" style="background:#21404a;color:#7fc8c4">→</div><p>Available now with a 60-day free trial.</p></div>
+  </div>
+  <p class="swipe">Would your team trust AI-ranked audit findings? 👇</p>
+  <div class="foot"><span>Source: AWS Security Blog, 1 Dec 2026</span><span>8 / 8</span></div>
+</section>
+
+<script>
+const steps=[['Discover','new resources & AI agents'],['Collect','evidence automatically'],['Map','to 15+ frameworks'],['Rank','gaps by priority'],['Fix','step-by-step + CLI'],['Re-check','on every change']];
+const g=document.getElementById('nodes');let h='';
+steps.forEach((s,i)=>{const a=-Math.PI/2+i*2*Math.PI/6,x=450+300*Math.cos(a),y=410+300*Math.sin(a);
+ const a2=-Math.PI/2+(i+0.5)*2*Math.PI/6, a1=a+0.36, a3=a+2*Math.PI/6-0.36;
+ h+=`<path d="M${450+300*Math.cos(a1)},${410+300*Math.sin(a1)} A300,300 0 0 1 ${450+300*Math.cos(a3)},${410+300*Math.sin(a3)}" stroke="#0f6b6e" stroke-width="5" fill="none" marker-end="url(#ar)"/>`;
+ h+=`<circle cx="${x}" cy="${y}" r="92" fill="${i%2?'#fff':'#0f6b6e'}" stroke="#0f6b6e" stroke-width="4"/>`;
+ h+=`<text x="${x}" y="${y-4}" text-anchor="middle" style="font:700 31px IDisp;fill:${i%2?'#10202b':'#fff'}">${s[0]}</text>`;
+ const w=s[1].split(' ');const l1=w.slice(0,Math.ceil(w.length/2)).join(' '),l2=w.slice(Math.ceil(w.length/2)).join(' ');
+ h+=`<text x="${x}" y="${y+28}" text-anchor="middle" style="font:500 19px I;fill:${i%2?'#5a6872':'#d7ebe9'}">${l1}</text><text x="${x}" y="${y+52}" text-anchor="middle" style="font:500 19px I;fill:${i%2?'#5a6872':'#d7ebe9'}">${l2}</text>`;});
+g.innerHTML=h;
+</script></body></html>
