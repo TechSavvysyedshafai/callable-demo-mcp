@@ -27,9 +27,9 @@ p{margin:0}.muted{color:var(--muted)}
 <section class="slide cover">
   <div class="kicker">New from AWS · 1 Dec 2026</div>
   <h1>Compliance teams spend <span style="color:#e5b05c">~3 months a year</span> collecting screenshots for audits.</h1>
-  <p class="muted" style="font-size:38px">AWS just launched AWS Assurance to make audit readiness always-on. Here is how it works, in 7 slides.</p>
+  <p class="muted" style="font-size:38px">AWS just launched AWS Assurance to make audit readiness always-on. Here is how it works, in 8 slides.</p>
   <p class="swipe">Swipe →</p>
-  <div class="foot"><span>Syed Shafai · Insurance BA &amp; UAT</span><span>1 / 8</span></div>
+  <div class="foot"><span>Syed Shafai · Insurance BA &amp; UAT</span><span>1 / 9</span></div>
 </section>
 
 <section class="slide">
@@ -41,7 +41,7 @@ p{margin:0}.muted{color:var(--muted)}
     <div class="row"><div class="dot x">3</div><p>Most tools check only technical settings and <b>ignore policies, training records and procedures</b> that frameworks also need.</p></div>
     <div class="row"><div class="dot x">4</div><p><b>AI agents</b> now change environments faster than any manual check can follow.</p></div>
   </div>
-  <div class="foot"><span>Source: AWS Security Blog, 1 Dec 2026</span><span>2 / 8</span></div>
+  <div class="foot"><span>Source: AWS Security Blog, 1 Dec 2026</span><span>2 / 9</span></div>
 </section>
 
 <section class="slide">
@@ -54,7 +54,7 @@ p{margin:0}.muted{color:var(--muted)}
     <text x="450" y="390" text-anchor="middle" style="font:700 44px IDisp;fill:#10202b">Always-on</text>
     <text x="450" y="440" text-anchor="middle" style="font:500 30px I;fill:#5a6872">audit readiness</text>
   </svg>
-  <div class="foot"><span>Re-runs automatically whenever a resource changes</span><span>3 / 8</span></div>
+  <div class="foot"><span>Re-runs automatically whenever a resource changes</span><span>3 / 9</span></div>
 </section>
 
 <section class="slide">
@@ -74,7 +74,7 @@ p{margin:0}.muted{color:var(--muted)}
     </g>
   </svg>
   <div style="display:flex;gap:28px"><div class="card" style="flex:1"><div class="big" style="font-size:96px">15+</div><p class="muted">built-in frameworks, plus your own custom ones</p></div><div class="card" style="flex:1"><div class="big" style="font-size:96px">4,000+</div><p class="muted">controls covered</p></div></div>
-  <div class="foot"><span>Bulk-upload policy documents; each is linked to every control it satisfies</span><span>4 / 8</span></div>
+  <div class="foot"><span>Bulk-upload policy documents; each is linked to every control it satisfies</span><span>4 / 9</span></div>
 </section>
 
 <section class="slide">
@@ -87,7 +87,7 @@ p{margin:0}.muted{color:var(--muted)}
     <div class="row"><div class="dot">✓</div><p>Exact <b>resource, account and Region</b> for each finding</p></div>
     <div class="row"><div class="dot">✓</div><p>Mark controls <b>"not applicable"</b> so you stop chasing irrelevant ones</p></div>
   </div>
-  <div class="foot"><span>Source: AWS Security Blog, 1 Dec 2026</span><span>5 / 8</span></div>
+  <div class="foot"><span>Source: AWS Security Blog, 1 Dec 2026</span><span>5 / 9</span></div>
 </section>
 
 <section class="slide">
@@ -99,7 +99,7 @@ p{margin:0}.muted{color:var(--muted)}
     <div class="row"><div class="dot">3</div><p>An <b>MCP server</b> lets AI assistants query compliance posture, findings and evidence inside your existing GRC and security workflows.</p></div>
   </div>
   <div class="card" style="background:var(--teal2);border-color:var(--teal2)"><p><b>Why it matters:</b> agents act fast and on their own. Compliance checks now have to move at the same speed.</p></div>
-  <div class="foot"><span>Source: AWS Security Blog, 1 Dec 2026</span><span>6 / 8</span></div>
+  <div class="foot"><span>Source: AWS Security Blog, 1 Dec 2026</span><span>6 / 9</span></div>
 </section>
 
 <section class="slide">
@@ -111,9 +111,26 @@ p{margin:0}.muted{color:var(--muted)}
     <div class="row"><div class="dot">3</div><p>Evidence comes straight from <b>CloudTrail, Config, IAM and Organizations</b>.</p></div>
     <div class="row"><div class="dot">4</div><p>Stored in an <b>AWS-managed immutable store or your own S3 bucket</b> (you control encryption, residency, retention).</p></div>
   </div>
-  <div class="foot"><span>Claims as stated by AWS; not independently tested</span><span>7 / 8</span></div>
+  <div class="foot"><span>Claims as stated by AWS; not independently tested</span><span>7 / 9</span></div>
 </section>
 
+<section class="slide">
+  <div class="kicker">What could it save? An illustration</div>
+  <h2>A mid-size insurer in the UAE, worked through</h2>
+  <div class="card" style="font-size:28px;line-height:1.5">
+    <b>Saving</b> = staff time saved + lower audit fees + less risk<br>
+    <span class="muted">= (cost of evidence work &times; % time cut) + (audit fees &times; % cut) + (chance of a drift finding &times; its cost &times; % fewer)</span>
+  </div>
+  <style>.roi td+td{padding-left:22px;white-space:nowrap;font-variant-numeric:tabular-nums}</style><table class="roi" style="width:100%;border-collapse:collapse;font-size:27px">
+    <tr style="font:600 21px IS;letter-spacing:.06em;text-transform:uppercase;color:#5a6872"><td style="padding:8px 6px">Per year (AED)</td><td style="text-align:right">Low</td><td style="text-align:right">Mid</td><td style="text-align:right">High</td></tr>
+    <tr style="border-top:2px solid #cfd8d6"><td style="padding:12px 6px">Staff time on evidence<br><span class="muted" style="font-size:21px">6 staff &times; AED 300k &times; 25% of year = 450k; cut 40/60/75%</span></td><td style="text-align:right">180,000</td><td style="text-align:right">270,000</td><td style="text-align:right">337,500</td></tr>
+    <tr style="border-top:2px solid #cfd8d6"><td style="padding:12px 6px">External audit fees<br><span class="muted" style="font-size:21px">AED 400k; cut 5/10/15%</span></td><td style="text-align:right">20,000</td><td style="text-align:right">40,000</td><td style="text-align:right">60,000</td></tr>
+    <tr style="border-top:2px solid #cfd8d6"><td style="padding:12px 6px">Risk of a drift finding<br><span class="muted" style="font-size:21px">30% chance &times; AED 250k = 75k expected; cut 25/50/75%</span></td><td style="text-align:right">18,750</td><td style="text-align:right">37,500</td><td style="text-align:right">56,250</td></tr>
+    <tr style="border-top:3px solid #10202b;font:700 28px IDisp"><td style="padding:14px 6px">Gross saving</td><td style="text-align:right">218,750</td><td style="text-align:right;color:#0f6b6e">347,500</td><td style="text-align:right">453,750</td></tr>
+  </table>
+  <p style="font-size:27px"><b>Rule:</b> worth buying if the yearly tool cost is below the saving. Mid case: up to <b>~AED 347k/yr</b> (~&#8377;80 lakh).</p>
+  <div class="foot"><span>Illustration: all inputs are assumptions, not AWS figures</span><span>8 / 9</span></div>
+</section>
 <section class="slide cover">
   <div class="kicker">My take, as an insurance BA</div>
   <h2 style="color:var(--paper)">Tools collect the evidence. People still decide what "compliant" means.</h2>
@@ -123,7 +140,7 @@ p{margin:0}.muted{color:var(--muted)}
     <div class="row"><div class="dot" style="background:#21404a;color:#7fc8c4">→</div><p>Available now with a 60-day free trial.</p></div>
   </div>
   <p class="swipe">Would your team trust AI-ranked audit findings? 👇</p>
-  <div class="foot"><span>Source: AWS Security Blog, 1 Dec 2026</span><span>8 / 8</span></div>
+  <div class="foot"><span>Source: AWS Security Blog, 1 Dec 2026</span><span>9 / 9</span></div>
 </section>
 
 <script>
